@@ -1,7 +1,5 @@
 # ZenUtil
 
-## General Lua functions for CC
-
 ZenFormat
 
 ZenMath
