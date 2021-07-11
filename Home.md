@@ -2,7 +2,7 @@
 
 ZenFormat
 
-[ZenMath](/ZenMath)
+[ZenMath](ZenMath)
 
 ZenPic
 
